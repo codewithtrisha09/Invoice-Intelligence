@@ -373,7 +373,7 @@ to resume without repeating completed documents.
 - Vendor and customer identification can be ambiguous.
 - Prediction probabilities are not calibrated.
 - Experiment 2 shares layout configurations between splits.
-- Experiment 2's held-out distortion coverage was limited
+- Experiment 2 held-out distortion coverage was limited
   to blur and low-contrast images.
 - Human verification is required before using extracted data
   for financial or accounting purposes.
