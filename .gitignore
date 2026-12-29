@@ -1,0 +1,45 @@
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Generated datasets and OCR caches
+dataset_v3/
+dataset_diverse/
+real_invoices/
+ocr_cache/
+**/ocr_cache/
+
+# Duplicate project folders
+Invoice-Intelligence-V2/
+invoice_intelligence/
+
+# Duplicate root models and reports
+/model.joblib
+/logistic_model.joblib
+/final_metrics.json
+
+# Generated test images
+test_*.png
+
+# Temporary files
+*.tmp
+*.log
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,7 @@
+opencv-python
+numpy
+pandas
+pytesseract
+scikit-learn==1.9.1
+joblib
+streamlit==1.69.0
